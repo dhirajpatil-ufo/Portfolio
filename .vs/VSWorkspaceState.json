@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src\\app",
+    "\\src\\app\\components",
+    "\\src\\app\\components\\count-up",
+    "\\src\\app\\components\\services",
+    "\\src\\app\\components\\stats"
+  ],
+  "SelectedNode": "\\.angular",
+  "PreviewInSolutionExplorer": false
+}
